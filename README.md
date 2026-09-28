@@ -44,6 +44,8 @@ Es una página de enlaces: un punto de entrada sencillo a mis perfiles (LinkedIn
 │  └─ images/
 │     ├─ favicon.svg
 │     └─ web-logo-carmena.svg
+├─ tools/
+│  └─ pixelcat.py   # genera el gato pixelado: python3 tools/pixelcat.py
 ├─ CNAME
 └─ README.md
 ```
