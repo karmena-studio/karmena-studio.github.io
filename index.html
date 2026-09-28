@@ -2,190 +2,161 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>karmena · Diseñadora Web y Front-End Junior | UX/UI</title>
-  <meta name="description" content="Portfolio de diseño web y front-end junior. UX/UI, interfaces funcionales y maquetación en HTML, CSS y JavaScript. Proyectos y proceso creativo." />
-  <meta name="author" content="Carla Mendoza Antillano"/>
-  <link rel="canonical" href="https://karmena.com/"/>
+  <title>Carla Mendoza · UI Designer &amp; Front-End Developer | karmena</title>
+  <meta name="description" content="Carla Mendoza (karmena), UI Designer & Front-End Developer en Barcelona. Diseño de interfaces y desarrollo web con Figma, WordPress y HTML/CSS/JS." />
+  <meta name="author" content="Carla Mendoza Antillano" />
+  <link rel="canonical" href="https://karmena.studio/" />
 
-  <meta property="og:title" content="karmena - Diseño Gráfico & Front-end"/>
-  <meta property="og:description" content="Diseño + código. Enlaces a mis perfiles y un resumen rápido de lo que hago." />
-  <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://karmena.studio/"/>
-  <meta property="og:image" content="https://karmena.studio/assets/images/og-image.jpg"/>
+  <meta property="og:title" content="karmena · Carla Mendoza" />
+  <meta property="og:description" content="UI Designer & Front-End Developer en Barcelona. Del diseño en Figma a la web en WordPress." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://karmena.studio/" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:image" content="https://karmena.studio/assets/images/og-image.jpg" />
 
-  <link rel="icon" href="assets/images/favicon.svg" type="image/x-icon"/>
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#F7F6FF" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#13101C" media="(prefers-color-scheme: dark)" />
 
-  <!-- Font Awesome v6.5.2 -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-  />
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700&display=swap" rel="stylesheet" />
 
-  <!-- Estilos -->
-  <link rel="stylesheet" href="styles/styles.css"/>
-  <link rel="stylesheet" href="styles/responsive.css"/>
+  <link rel="stylesheet" href="styles/styles.css" />
 </head>
 
 <body>
-  <main class="screen">
-    <div class="shell">
-      <!-- Marca -->
-      <header class="brand">
-        <img src="assets/images/web-logo-carmena.svg" alt="karmena" class="brand-logo"/>
-        <p class="brand-tag">del diseño al código</p>
-      </header>
+  <!-- Flecha de karmena, reutilizada en todos los botones -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <polygon points="15.86 3.86 8.95 3.86 14.69 9.6 0 9.6 0 14.4 14.69 14.4 8.95 20.14 15.86 20.14 24 12 15.86 3.86" />
+    </symbol>
+  </svg>
 
-      <section class="layout">
-        <!-- Columna izquierda -->
-        <div class="intro">
-          <h1 class="title">
-            front-end<br />
-            <span class="accent">&amp; diseño digital</span>
-          </h1>
+  <div class="page">
+    <header class="brand reveal" style="--i: 0">
+      <svg class="brand-logo" viewBox="0 0 183.33 29.83" role="img" aria-labelledby="logo-title">
+        <title id="logo-title">karmena</title>
+        <path d="M35.47,29.83c-1.62,0-3.07-.28-4.34-.83-1.27-.55-2.28-1.36-3.03-2.43-.75-1.07-1.13-2.37-1.13-3.9s.37-2.86,1.13-3.88c.75-1.03,1.78-1.8,3.08-2.32,1.3-.52,2.78-.78,4.43-.78h6.89v-1.47c0-1.32-.4-2.37-1.19-3.17-.8-.8-2.02-1.19-3.67-1.19s-2.86.38-3.72,1.15c-.86.77-1.42,1.76-1.7,2.99l-4.41-1.42c.37-1.22.96-2.33,1.77-3.33.81-.99,1.89-1.8,3.24-2.41,1.35-.61,2.97-.92,4.87-.92,2.94,0,5.25.75,6.94,2.25,1.68,1.5,2.53,3.63,2.53,6.38v9.33c0,.92.43,1.38,1.29,1.38h1.93v3.95h-3.54c-1.07,0-1.95-.28-2.62-.83-.67-.55-1.01-1.3-1.01-2.25v-.14h-.69c-.25.46-.61,1-1.1,1.61-.49.61-1.21,1.14-2.16,1.59-.95.44-2.21.67-3.77.67ZM36.16,25.93c1.9,0,3.43-.54,4.59-1.63,1.16-1.09,1.75-2.58,1.75-4.48v-.46h-6.61c-1.26,0-2.27.27-3.03.8-.77.54-1.15,1.32-1.15,2.37s.4,1.87,1.19,2.48c.8.61,1.88.92,3.26.92Z" />
+        <path d="M53.8,29.19V5.99h4.64v2.66h.73c.37-.95.96-1.65,1.77-2.09.81-.44,1.81-.67,3.01-.67h2.71v4.27h-2.89c-1.53,0-2.79.42-3.77,1.26-.98.84-1.47,2.14-1.47,3.88v13.87h-4.73Z" />
+        <path d="M70.42,29.19V6.27h4.64v2.66h.73c.43-.8,1.12-1.5,2.07-2.11.95-.61,2.24-.92,3.86-.92s3.04.34,4.07,1.03c1.03.69,1.8,1.57,2.32,2.64h.73c.52-1.04,1.28-1.91,2.27-2.62.99-.7,2.41-1.06,4.25-1.06,1.47,0,2.77.3,3.9.9,1.13.6,2.04,1.49,2.71,2.66.67,1.18,1.01,2.64,1.01,4.39v15.34h-4.73v-14.98c0-1.38-.38-2.44-1.13-3.19-.75-.75-1.81-1.13-3.19-1.13-1.47,0-2.65.48-3.54,1.42-.89.95-1.33,2.31-1.33,4.09v13.78h-4.73v-14.98c0-1.38-.38-2.44-1.13-3.19-.75-.75-1.81-1.13-3.19-1.13-1.47,0-2.65.48-3.54,1.42-.89.95-1.33,2.31-1.33,4.09v13.78h-4.73Z" />
+        <path d="M119.02,29.83c-2.3,0-4.3-.48-6.02-1.45-1.72-.96-3.05-2.33-4.02-4.09-.96-1.76-1.45-3.8-1.45-6.13v-.55c0-2.36.47-4.42,1.42-6.18.95-1.76,2.27-3.12,3.97-4.09,1.7-.96,3.67-1.45,5.9-1.45s4.08.48,5.72,1.45c1.64.96,2.92,2.3,3.84,4.02.92,1.72,1.38,3.72,1.38,6.02v1.79h-17.41c.06,1.99.73,3.58,2,4.75,1.27,1.18,2.86,1.77,4.75,1.77,1.78,0,3.12-.4,4.02-1.19.9-.8,1.6-1.71,2.09-2.76l3.9,2.02c-.43.86-1.05,1.76-1.86,2.71-.81.95-1.88,1.75-3.19,2.39-1.32.64-3,.96-5.05.96ZM112.41,15.55h12.54c-.12-1.71-.73-3.05-1.84-4.02-1.1-.96-2.54-1.45-4.32-1.45s-3.22.48-4.34,1.45c-1.12.96-1.8,2.3-2.04,4.02Z" />
+        <path d="M134.32,29.19V6.27h4.64v3.4h.73c.43-.92,1.19-1.78,2.3-2.57,1.1-.8,2.74-1.19,4.92-1.19,1.71,0,3.24.38,4.57,1.15,1.33.77,2.38,1.85,3.15,3.24.77,1.39,1.15,3.07,1.15,5.03v13.87h-4.73v-13.5c0-1.96-.49-3.41-1.47-4.34-.98-.93-2.33-1.4-4.04-1.4-1.96,0-3.53.64-4.71,1.93-1.18,1.29-1.77,3.15-1.77,5.6v11.71h-4.73Z" />
+        <path d="M168.45,29.83c-1.62,0-3.07-.28-4.34-.83-1.27-.55-2.28-1.36-3.03-2.43-.75-1.07-1.13-2.37-1.13-3.9s.37-2.86,1.13-3.88c.75-1.03,1.78-1.8,3.08-2.32,1.3-.52,2.78-.78,4.43-.78h6.89v-1.47c0-1.32-.4-2.37-1.19-3.17-.8-.8-2.02-1.19-3.67-1.19s-2.86.38-3.72,1.15c-.86.77-1.42,1.76-1.7,2.99l-4.41-1.42c.37-1.22.96-2.33,1.77-3.33.81-.99,1.89-1.8,3.24-2.41,1.35-.61,2.97-.92,4.87-.92,2.94,0,5.25.75,6.94,2.25,1.68,1.5,2.53,3.63,2.53,6.38v9.33c0,.92.43,1.38,1.29,1.38h1.93v3.95h-3.54c-1.07,0-1.95-.28-2.62-.83-.67-.55-1.01-1.3-1.01-2.25v-.14h-.69c-.25.46-.61,1-1.1,1.61-.49.61-1.21,1.14-2.16,1.59-.95.44-2.21.67-3.77.67ZM169.14,25.93c1.9,0,3.43-.54,4.59-1.63,1.16-1.09,1.75-2.58,1.75-4.48v-.46h-6.61c-1.26,0-2.27.27-3.03.8-.77.54-1.15,1.32-1.15,2.37s.4,1.87,1.19,2.48c.8.61,1.88.92,3.26.92Z" />
+        <path d="M17.26,6.77c.56-.56,1.31-.87,2.1-.87h5.33s-11.97,11.97-11.97,11.97l11.97,11.97h-5.33c-.79,0-1.54-.31-2.1-.87l-11.1-11.1,11.1-11.1Z" />
+        <path d="M0,0l3.77,3.77c.56.56.87,1.31.87,2.1v15.69s-3.5,0-3.5,0C.51,21.56,0,21.05,0,20.42v-3.5S0,0,0,0Z" />
+      </svg>
+    </header>
 
-          <p class="bio">
-            👋 Soy Carla. Trabajo en la intersección entre diseño y front-end.
-            Diseño y desarrollo interfaces web responsive con HTML, CSS y JavaScript,
-            cuidando la experiencia de usuario y el código limpio.
-          </p>
+    <main class="main">
+      <section class="intro" aria-labelledby="name">
+        <h1 id="name" class="name reveal" style="--i: 1">Carla Mendoza</h1>
+        <p class="role reveal" style="--i: 2">UI Designer &amp; Front-End Developer</p>
+        <p class="bio reveal" style="--i: 3">
+          Diseño interfaces y las llevo a la web: de Figma a WordPress, cuidando estructura, rendimiento y detalle visual.
+        </p>
 
-          <section class="now">
-            <h2 class="now-title">
-              <img src="assets/icons/arrow.svg" alt="" aria-hidden="true"/>
-              trabajando en...
-            </h2>
-            <p class="now-text">
-              Iterando la identidad visual de karmena para alinear el laboratorio con el portfolio profesional
-            </p>
-          </section>
-
-          <div class="meta">
-            <span class="pill"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Barcelona</span>
-            <span class="pill"><i class="fa-solid fa-code" aria-hidden="true"></i> HTML · CSS · JavaScript</span>
-            <span class="pill"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i> Branding · Packaging</span>
-            <span class="pill"><i class="fa-solid fa-globe" aria-hidden="true"></i> UX · UI · IxD</span>
-            <span class="pill"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i>Disponible para oportunidades en diseño web y front-end</span>
-          </div>
-        </div>
-
-        <!-- Columna derecha -->
-        <aside class="side">
-          <nav class="links" aria-label="Enlaces principales">
-            <a class="link-btn" href="https://github.com/karmena-studio" target="_blank" rel="noopener noreferrer">
-              <i class="fa-brands fa-github" aria-hidden="true"></i>
-              GitHub
-              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-            </a>
-
-            <a class="link-btn" href="https://www.linkedin.com/in/carmenant/" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-linkedin" aria-hidden="true"></i>
-              LinkedIn
-              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-            </a>
-
-            <a class="link-btn" href="https://www.behance.net/karmena-studio" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-behance" aria-hidden="true"></i>
-              Behance
-              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-            </a>
-
-            <a class="link-btn" href="https://instagram.com/karmena.studio" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-instagram" aria-hidden="true"></i>
-              Instagram
-              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-            </a>
-          </nav>
-
-          <!-- Carrusel simple -->
-          <section class="carousel" aria-label="Highlights">
-            <h2 class="mini-title">mis áreas de trabajo principales</h2>
-
-            <div class="rail" tabindex="0">
-              <article class="card" id="c1">
-                <h3 class="card-title">
-                  <img src="assets/icons/arrow.svg" alt="" aria-hidden="true"/>
-                  Front-End
-                </h3>
-                <p>Maquetación responsive con foco en estructura clara y mantenible.
-                  Traducción de diseño a código cuidando intención y usabilidad.</p>
-                <span class="chip">HTML · CSS · JavaScript</span>
-                <span class="chip">Grid · Flexbox</span>
-                <span class="chip">Responsive</span>
-              </article>
-
-              <article class="card" id="c2">
-                <h3 class="card-title">
-                  <img src="assets/icons/arrow.svg" alt="" aria-hidden="true"/>
-                  UX/UI
-                </h3>
-                <p>Diseño de interfaces centrado en el uso real, la claridad y la viabilidad técnica. La experiencia importa tanto como el diseño visual.</p>
-                <span class="chip">Interacción (IxD)</span>
-                <span class="chip">Usabilidad</span>
-                <span class="chip">Prototipado</span>
-              </article>
-
-              <article class="card" id="c3">
-                <h3 class="card-title">
-                  <img src="assets/icons/arrow.svg" alt="" aria-hidden="true"/>
-                  Branding
-                </h3>
-                <p>Base sólida en identidad visual y branding aplicados a producto digital. Trabajo la coherencia visual como parte activa de la experiencia de usuario.</p>
-                <span class="chip">Identidad</span>
-                <span class="chip">Consistencia visual</span>
-              </article>
-            </div>
-
-            <div class="carousel-controls" aria-label="Controles del carrusel">
-              <!-- Estado por defecto (sin :target) -->
-               <div class="controls is-default">
-                <a class="arrow next" href="#c2" aria-label="Siguiente">›</a>
-              </div>
-              
-              <div class="controls is-c1">
-                <a class="arrow next" href="#c2" aria-label="Siguiente">›</a>
-              </div>
-              
-              <div class="controls is-c2">
-                <a class="arrow prev" href="#c1" aria-label="Anterior">‹</a>
-                <a class="arrow next" href="#c3" aria-label="Siguiente">›</a>
-              </div>
-              
-              <div class="controls is-c3">
-                <a class="arrow prev" href="#c2" aria-label="Anterior">‹</a>
-              </div>
-            </div>
-          </section>
-        </aside>
+        <ul class="tags reveal" style="--i: 4" aria-label="Ubicación y herramientas">
+          <li>Barcelona</li>
+          <li>WordPress</li>
+          <li>Figma</li>
+          <li>HTML/CSS/JS</li>
+        </ul>
       </section>
 
-      <!-- Contacto (Formspree) -->
-      <section class="contact" aria-label="Formulario de contacto">
-        <h2 class="mini-title">Déjame tu email y hablamos ☕️</h2>
-        <form class="contact-form" action="https://formspree.io/f/xbdolqbj" method="POST">
-          <div class="field">
-            <label for="contact-email" class="sr-only">Tu email</label>
-            <input
-              id="contact-email"
-              type="email"
-              name="email"
-              placeholder="Tu email"
-              autocomplete="email"
-              inputmode="email"
-              required
-            />
-          </div>
-          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
-          <button class="btn" type="submit">Enviar</button>
-        </form>
-      </section>
-      <footer class="foot">
-        <p>© 2026 karmena</p>
-      </footer>
-    </div>
-  </main>
+      <nav class="links" aria-label="Mis enlaces">
+        <ul>
+          <li class="reveal" style="--i: 5">
+            <a class="link" href="https://www.linkedin.com/in/carmenant/" target="_blank" rel="noopener noreferrer">
+              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+              <span class="link-label">LinkedIn</span>
+              <span class="sr-only">(se abre en una pestaña nueva)</span>
+              <svg class="link-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow" /></svg>
+            </a>
+          </li>
+
+          <li class="reveal" style="--i: 6">
+            <a class="link" href="https://www.behance.net/karmena-studio" target="_blank" rel="noopener noreferrer">
+              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M6.938 4.503c.702 0 1.34.06 1.92.188.577.13 1.07.33 1.485.61.41.28.733.65.96 1.12.225.47.34 1.05.34 1.73 0 .74-.17 1.36-.507 1.86-.338.5-.837.9-1.502 1.22.906.26 1.576.72 2.022 1.37.448.66.665 1.45.665 2.36 0 .75-.13 1.39-.41 1.93-.28.55-.67 1-1.16 1.35-.48.348-1.05.6-1.67.767-.61.165-1.252.254-1.91.254H0V4.51h6.938v-.007zM16.94 16.665c.44.428 1.073.643 1.894.643.59 0 1.1-.148 1.53-.447.424-.29.68-.61.78-.94h2.588c-.403 1.28-1.048 2.2-1.9 2.75-.85.56-1.884.83-3.08.83-.837 0-1.584-.13-2.272-.4-.673-.27-1.24-.65-1.72-1.14-.464-.49-.823-1.08-1.077-1.77-.253-.69-.373-1.45-.373-2.27 0-.803.135-1.54.403-2.23.27-.7.644-1.28 1.12-1.79.495-.51 1.063-.9 1.736-1.194s1.4-.433 2.22-.433c.91 0 1.69.164 2.38.523.67.34 1.22.82 1.66 1.4.44.586.75 1.26.94 2.02.19.75.25 1.54.21 2.38h-7.69c0 .84.28 1.632.71 2.065l-.08.03zm-10.24.05c.317 0 .62-.03.906-.093.29-.06.548-.165.763-.3.21-.135.39-.328.52-.583.13-.24.19-.57.19-.96 0-.75-.22-1.29-.64-1.62-.43-.32-.99-.48-1.69-.48H3.24v4.05H6.7v-.03zm13.607-5.65c-.352-.385-.94-.592-1.657-.592-.468 0-.855.074-1.166.238-.302.15-.55.35-.74.59-.19.24-.317.48-.392.75-.075.26-.12.5-.135.71h4.762c-.07-.75-.33-1.3-.68-1.69v.01zM6.52 10.45c.574 0 1.05-.134 1.425-.412.374-.27.554-.72.554-1.338 0-.344-.07-.625-.18-.846-.13-.22-.3-.39-.5-.512-.21-.124-.45-.21-.72-.257-.27-.053-.56-.074-.84-.074H3.23v3.44h3.29zm9.098-4.958h5.968v1.454h-5.968V5.48v.01z" />
+              </svg>
+              <span class="link-label">Behance</span>
+              <span class="sr-only">(se abre en una pestaña nueva)</span>
+              <svg class="link-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow" /></svg>
+            </a>
+          </li>
+
+          <li class="reveal" style="--i: 7">
+            <a class="link" href="https://github.com/karmena-studio" target="_blank" rel="noopener noreferrer">
+              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+              </svg>
+              <span class="link-label">GitHub</span>
+              <span class="sr-only">(se abre en una pestaña nueva)</span>
+              <svg class="link-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow" /></svg>
+            </a>
+          </li>
+
+          <li class="reveal" style="--i: 8">
+            <a class="link" href="https://instagram.com/karmena.studio" target="_blank" rel="noopener noreferrer">
+              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <g fill="none" stroke="currentColor" stroke-width="2.2">
+                  <rect x="2.1" y="2.1" width="19.8" height="19.8" rx="5.6" />
+                  <circle cx="12" cy="12" r="4.4" />
+                </g>
+                <circle cx="17.6" cy="6.4" r="1.4" fill="currentColor" />
+              </svg>
+              <span class="link-label">Instagram</span>
+              <span class="sr-only">(se abre en una pestaña nueva)</span>
+              <svg class="link-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow" /></svg>
+            </a>
+          </li>
+
+          <!-- Email sin exponer la dirección: formulario de Formspree desplegable -->
+          <li class="reveal" style="--i: 9">
+            <details class="contact">
+              <summary class="link">
+                <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+                    <rect x="1.6" y="4.1" width="20.8" height="15.8" rx="2.6" />
+                    <path d="m2.4 5.4 9.6 7.4 9.6-7.4" />
+                  </g>
+                </svg>
+                <span class="link-label">Email</span>
+                <svg class="link-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow" /></svg>
+              </summary>
+
+              <form class="contact-form" action="https://formspree.io/f/xbdolqbj" method="POST">
+                <label for="contact-email" class="contact-label">Déjame tu email y te escribo.</label>
+                <div class="contact-row">
+                  <input
+                    id="contact-email"
+                    type="email"
+                    name="email"
+                    placeholder="tu@email.com"
+                    autocomplete="email"
+                    inputmode="email"
+                    required
+                  />
+                  <button class="contact-btn" type="submit">Enviar</button>
+                </div>
+                <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              </form>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </main>
+
+    <footer class="foot reveal" style="--i: 10">
+      <p>© 2026 karmena</p>
+    </footer>
+  </div>
 </body>
 </html>

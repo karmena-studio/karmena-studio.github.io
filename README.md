@@ -2,33 +2,34 @@
   <img src="/assets/images/web-logo-carmena.svg" alt="karmena logo" width="500">
 </p>
 <p align="center">
-  Diseño gráfico & Front-End en formación
+  UI Designer & Front-End Developer
 </p>
 
 <h1>karmena — web personal</h1>
 
-Web personal de **Carla Mendoza**, perfil híbrido de diseño gráfico y Front-End en formación.
+Web personal de **Carla Mendoza**, UI Designer & Front-End Developer en Barcelona.
 
-El objetivo de esta web es tener un espacio **claro, mantenible y sin scroll**, que funcione como punto de entrada a mis perfiles profesionales (LinkedIn, GitHub, Behance).
+Es una página de enlaces: un punto de entrada sencillo a mis perfiles (LinkedIn, Behance, GitHub, Instagram) y un formulario de contacto. Publicada en [karmena.studio](https://karmena.studio).
 
 ---
 
 ## 🧭 Enfoque del proyecto
 
-- Diseño visual sobrio y funcional
-- Layout en una sola pantalla (sin scroll)
-- Prioridad en jerarquía visual y legibilidad
-- Código simple y fácil de mantener
-- Sin frameworks ni JavaScript innecesario
+- Una sola columna centrada, mobile first
+- Modo claro y oscuro con `prefers-color-scheme`
+- Accesible: landmarks, foco visible, contraste AA y respeto a `prefers-reduced-motion`
+- Sin frameworks ni JavaScript
+- Iconos y logo en SVG inline (sin librerías de iconos)
 
 ---
 
 ## 🛠️ Tecnologías utilizadas
 
 - HTML5 semántico
-- CSS3 (Flexbox, Grid)
-- Responsive design
-- SVG para iconografía y branding
+- CSS3 (custom properties, Flexbox, Grid)
+- SVG
+- [Formspree](https://formspree.io) para el formulario de contacto (así el email no queda expuesto en la web)
+- GitHub Pages
 
 ---
 
@@ -38,34 +39,20 @@ El objetivo de esta web es tener un espacio **claro, mantenible y sin scroll**, 
 /
 ├─ index.html
 ├─ styles/
-│  ├─ styles.css
-│  └─ responsive.css
+│  └─ styles.css
 ├─ assets/
-│  ├─ images/
-│  │  └─ web-logo-carmena.svg
-│  └─ icons/
+│  └─ images/
 │     ├─ favicon.svg
-│     └─ arrow.svg
+│     └─ web-logo-carmena.svg
+├─ CNAME
 └─ README.md
 ```
 
 ---
 
-## 🚧 Estado del proyecto
-
-En desarrollo activo.  
-La sección **“en qué ando”** se actualiza según el proyecto en el que esté trabajando.
-
----
-
 ## 🔗 Enlaces
 
-- LinkedIn: https://www.linkedin.com/in/karmena-studio
-- GitHub: https://github.com/karmena-studio
+- LinkedIn: https://www.linkedin.com/in/carmenant/
 - Behance: https://www.behance.net/karmena-studio
-
----
-
-## ✉️ Contacto
-
-holakarmena@gmail.com
+- GitHub: https://github.com/karmena-studio
+- Instagram: https://instagram.com/karmena.studio
