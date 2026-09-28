@@ -21,6 +21,8 @@
   --primary:       var(--color-primary);
   --on-primary:    #FFFFFF;
   --focus:         var(--color-primary);
+  --mark:          rgba(0, 255, 200, 0.45);
+  --on-accent:     var(--color-primary);
 
   --radius: 0.875rem;
   --ease:   cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -38,6 +40,8 @@
     --primary:       var(--color-secondary);
     --on-primary:    #13101C;
     --focus:         var(--color-accent);
+    --mark:          rgba(0, 255, 200, 0.22);
+    --on-accent:     #13101C;
   }
 }
 
@@ -95,11 +99,14 @@ body {
 
 /* Layout */
 .page {
+  position: relative;
+  z-index: 1;
   width: min(100%, 28rem);
   min-height: 100vh;
   min-height: 100svh;
   margin-inline: auto;
-  padding: clamp(2.5rem, 9vh, 5rem) 1.25rem 2rem;
+  /* abajo deja sitio para el gato */
+  padding: clamp(2.5rem, 9vh, 5rem) 1.25rem 5.5rem;
 
   display: flex;
   flex-direction: column;
@@ -135,6 +142,13 @@ body {
   font-size: 1.0625rem;
   font-weight: 500;
   color: var(--primary);
+}
+
+.role-mark {
+  padding-inline: 0.2em;
+  background: linear-gradient(transparent 58%, var(--mark) 58%, var(--mark) 92%, transparent 92%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .bio {
@@ -203,17 +217,26 @@ body {
 
 .link-arrow {
   flex-shrink: 0;
-  width: 0.875rem;
-  height: 0.875rem;
+  width: 1.75rem;
+  height: 1.75rem;
+  padding: 0.45rem;
+  border-radius: 50%;
   fill: var(--primary);
   transform: rotate(-45deg);
-  transition: transform 0.25s var(--ease);
+  transition:
+    transform 0.25s var(--ease),
+    background-color 0.2s ease;
 }
 
 @media (hover: hover) {
   .link:hover {
     border-color: var(--primary);
     background: var(--surface-hover);
+  }
+
+  .link:hover .link-arrow {
+    background: var(--color-accent);
+    fill: var(--on-accent);
   }
 
   a.link:hover .link-arrow {
@@ -236,6 +259,8 @@ body {
 
 .contact[open] .link-arrow {
   transform: rotate(-90deg);
+  background: var(--color-accent);
+  fill: var(--on-accent);
 }
 
 .contact[open] summary {
@@ -308,6 +333,93 @@ body {
 .foot {
   margin-top: 3rem;
   font-size: 0.8125rem;
+}
+
+/* Gato paseando */
+/* fijo al borde inferior y por detrás del contenido */
+.cat-floor {
+  position: fixed;
+  inset: auto 0 calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  z-index: 0;
+  height: 2.5rem;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cat {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 4rem;
+  /* sin animación: sentado a la derecha */
+  transform: translateX(calc(100vw - 7rem));
+}
+
+.cat-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.cat-body,
+.cat-leg {
+  fill: var(--primary);
+}
+
+.cat-tail {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 4;
+  stroke-linecap: round;
+  transform-origin: 12px 19px;
+}
+
+.cat-eye {
+  fill: var(--color-accent);
+}
+
+.cat-leg {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* cruza la pantalla, se gira fuera de ella y vuelve */
+  .cat {
+    animation: cat-walk 36s linear infinite;
+    /* empieza ya dentro de la pantalla */
+    animation-delay: -4s;
+  }
+
+  .cat-leg--a {
+    animation: cat-step 0.5s ease-in-out infinite alternate;
+  }
+
+  .cat-leg--b {
+    animation: cat-step 0.5s ease-in-out infinite alternate-reverse;
+  }
+
+  .cat-tail {
+    animation: cat-tail 1.6s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes cat-walk {
+  0%     { transform: translateX(-5rem) scaleX(1); }
+  49.99% { transform: translateX(100vw) scaleX(1); }
+  50%    { transform: translateX(100vw) scaleX(-1); }
+  100%   { transform: translateX(-5rem) scaleX(-1); }
+}
+
+@keyframes cat-step {
+  from { transform: rotate(16deg); }
+  to   { transform: rotate(-16deg); }
+}
+
+@keyframes cat-tail {
+  from { transform: rotate(-8deg); }
+  to   { transform: rotate(10deg); }
 }
 
 /* Entrada suave */
