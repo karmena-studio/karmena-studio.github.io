@@ -9,7 +9,7 @@
 
 Web personal de **Carla Mendoza**, UI Designer & Front-End Developer en Barcelona.
 
-Es una página de enlaces: un punto de entrada sencillo a mis perfiles (LinkedIn, Behance, GitHub, Instagram) y un formulario de contacto. Publicada en [karmena.studio](https://karmena.studio).
+Es una página de enlaces: un punto de entrada sencillo a mis perfiles (LinkedIn, Behance, GitHub, Instagram) y un formulario de contacto. Publicada en [karmena-studio.github.io](https://karmena-studio.github.io).
 
 ---
 
@@ -46,7 +46,6 @@ Es una página de enlaces: un punto de entrada sencillo a mis perfiles (LinkedIn
 │     └─ web-logo-carmena.svg
 ├─ tools/
 │  └─ pixelcat.py   # genera el gato pixelado: python3 tools/pixelcat.py
-├─ CNAME
 └─ README.md
 ```
 
